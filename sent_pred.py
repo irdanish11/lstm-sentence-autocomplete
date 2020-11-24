@@ -145,14 +145,14 @@ def predict_sent(input_text, model, tokenizer, num_words=3, num_sent=3):
     out_sent = sorted_sent[0:num_sent]
     return out_sent, probs_lst
 
-########## Run following lines on global scope ########## 
-num_words = 3
-model = load_model('word_pred_Model4.h5')
-tokenizer = load(open('tokenizer_Model4','rb'))
+if __name__ == '__main__':
+    num_words = 3
+    model = load_model('word_pred_Model4.h5')
+    tokenizer = load(open('tokenizer_Model4','rb'))
 
-#Making predictions
-input_text = 'ac is not' 
-out_sent, probs = predict_sent(input_text, model, tokenizer, num_words=[4], num_sent=3)
+    #Making predictions
+    input_text = 'ac is not' 
+    out_sent, probs = predict_sent(input_text, model, tokenizer, num_words=[4], num_sent=3)
     
 
 

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+
+# Training data is private: never commit corpora
+*.csv
+processed_sentences*.txt
+checkpoints/
+pb_model/

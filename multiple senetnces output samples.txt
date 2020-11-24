@@ -37,9 +37,7 @@ Input: please fix the light
 Output:
         please fix the light bulb in the
         please fix the light out in the
-        please fix the light out at judges
         please fix the light out at level
-        please fix the light out in chambers
 
 
 Input: tap in bathroom
